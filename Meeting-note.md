@@ -15,6 +15,8 @@ Remote assist - https://customers.microsoft.com/en-us/story/850776-bhp-energy-dy
 
 AR guide - https://dynamics.microsoft.com/ko-kr/mixed-reality/guides/
 
+AR hololens 도슨트 - http://sampartners.co.kr/portfolio-item/ar-glasses-docentar%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%9C-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%A0%84%EC%8B%9C%EA%B2%BD%ED%97%98ux-project/
+
 
 ### 3D resource
 
