@@ -11,6 +11,10 @@ Microsoft Mesh - https://www.microsoft.com/en-us/mesh?activetab=pivot:primaryr7
 
 3D scanner - https://www.youtube.com/watch?v=YizMalWigkI
 
+Remote assist - https://customers.microsoft.com/en-us/story/850776-bhp-energy-dynamics-365-hololens
+
+AR guide - https://dynamics.microsoft.com/ko-kr/mixed-reality/guides/
+
 
 ### 3D resource
 
@@ -21,12 +25,15 @@ https://free3d.com/ko/3d-models/%EA%B1%B4%EC%B6%95%EB%AC%BC
 
 Roar AR - https://www.youtube.com/watch?v=r9fu8VV72tc&t=71s
 
+
 ### Document
 MRTK - https://docs.microsoft.com/ko-kr/windows/mixed-reality/develop/install-the-tools?tabs=unity
 
 Hololens Bulid - https://docs.microsoft.com/ko-kr/windows/mixed-reality/develop/unity/exporting-and-building-a-unity-visual-studio-solution
 
 Hololens emulator - https://docs.microsoft.com/ko-kr/windows/mixed-reality/develop/platform-capabilities-and-apis/using-the-hololens-emulator
+
+Hololens2 Azure cloud services - https://docs.microsoft.com/ko-kr/windows/mixed-reality/develop/unity/tutorials/mr-learning-azure-01
 
 Azure anchor get started - https://docs.microsoft.com/ko-kr/azure/spatial-anchors/quickstarts/get-started-android?tabs=azure-portal%2Copenproject-java
 
