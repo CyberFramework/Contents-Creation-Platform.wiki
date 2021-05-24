@@ -5,6 +5,8 @@
 
 ### 아이디어
 
+Microsoft Mesh - https://www.microsoft.com/en-us/mesh?activetab=pivot:primaryr7
+
 3D 그림판 - https://www.youtube.com/watch?v=imjB-5CxGIM
 
 3D scanner - https://www.youtube.com/watch?v=YizMalWigkI
@@ -29,3 +31,5 @@ Hololens emulator - https://docs.microsoft.com/ko-kr/windows/mixed-reality/devel
 Azure anchor get started - https://docs.microsoft.com/ko-kr/azure/spatial-anchors/quickstarts/get-started-android?tabs=azure-portal%2Copenproject-java
 
 Azure spatial anchor relationshop - https://docs.microsoft.com/ko-kr/azure/spatial-anchors/concepts/anchor-relationships-way-finding
+
+Obj importer - http://wiki.unity3d.com/index.php?title=ObjImporter
