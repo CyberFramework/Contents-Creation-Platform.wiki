@@ -25,3 +25,26 @@ Windows Mixed Reality(HoloLens 디바이스 지원): 4.2.1
 ARCore XR 플러그 인(Android 디바이스 지원): 3.1.3
 
 ARKit XR 플러그 인(iOS 디바이스 지원): 3.1.3
+
+## 빠른 시작: Azure Spatial Anchors를 사용하는 Unity HoloLens 앱 만들기
+
+ref: https://docs.microsoft.com/ko-kr/azure/spatial-anchors/quickstarts/get-started-unity-hololens?tabs=azure-portal
+
+Unity(LTS) 및 Visual Studio 2019 이상이 설치된 Windows 컴퓨터가 필요합니다. 
+
+ASA SDK 버전 2.9 이상(Unity XR 플러그 인 프레임워크 사용)에서 Unity 2020 LTS 를 사용하거나 ASA SDK 버전 2.8 이하에서 Unity 2019 LTS 를 사용합니다. 
+
+Visual Studio 설치에는 유니버설 Windows 플랫폼 개발 워크로드 및 Windows 10 SDK(10.0.18362.0 이상) 구성 요소가 포함되어야 합니다. 
+
+Windows용 Git 및 Git LFS도 설치해야 합니다.
+
+
+개발자 모드가 설정된 HoloLens 디바이스가 필요합니다. 
+
+Windows 10 2020년 5월 업데이트가 디바이스에 설치되어 있어야 합니다. 
+
+HoloLens의 최신 릴리스로 업데이트하려면 설정 앱을 열고 업데이트 및 보안 으로 이동한 다음, 업데이트 확인 을 선택합니다.
+
+앱에서 SpatialPerception 기능을 사용하도록 설정해야 합니다. 이 설정은 빌드 설정 > 플레이어 설정 > 게시 설정 > 기능 에 있습니다.
+
+앱에서 Windows Mixed Reality SDK 의 Virtual Reality Supported(가상 현실 지원)를 사용하도록 설정해야 합니다. 이 설정은 빌드 설정 > 플레이어 설정 > XR 설정 에 있습니다.
