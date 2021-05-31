@@ -48,3 +48,17 @@ HoloLens의 최신 릴리스로 업데이트하려면 설정 앱을 열고 업�
 앱에서 SpatialPerception 기능을 사용하도록 설정해야 합니다. 이 설정은 빌드 설정 > 플레이어 설정 > 게시 설정 > 기능 에 있습니다.
 
 앱에서 Windows Mixed Reality SDK 의 Virtual Reality Supported(가상 현실 지원)를 사용하도록 설정해야 합니다. 이 설정은 빌드 설정 > 플레이어 설정 > XR 설정 에 있습니다.
+
+## 빠른 시작: Azure Spatial Anchors를 사용하여 Unity Android 앱 만들기
+
+ref: https://docs.microsoft.com/ko-kr/azure/spatial-anchors/quickstarts/get-started-unity-android?tabs=azure-portal
+
+Android SDK 및 NDK 도구 및 OpenJDK 모듈이 있는 Android 빌드 지원 을 포함하여 Unity(LTS)가 설치된 Windows 또는 macOS 머신. ASA SDK 버전 2.9 이상(Unity XR 플러그 인 프레임워크 사용)에서 Unity 2020 LTS 를 사용하거나 ASA SDK 버전 2.8 이하에서 Unity 2019 LTS 를 사용합니다.
+
+Windows에서 실행하는 경우 Windows용 Git 및 Git LFS도 필요합니다.
+
+macOS에서 실행하는 경우 HomeBrew를 통해 Git이 설치됩니다. 터미널의 한 줄에 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" 명령을 입력합니다. 그런 다음, brew install git 및 brew install git-lfs를 실행합니다.
+
+개발자 사용 및 ARCore 지원 Android 디바이스.
+
+컴퓨터가 Android 디바이스와 통신하려면 추가 디바이스 드라이버가 필요할 수 있습니다. 추가 정보 및 지침은 여기를 참조하세요.
