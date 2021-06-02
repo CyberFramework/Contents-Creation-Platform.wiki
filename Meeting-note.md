@@ -39,6 +39,8 @@ Hololens2 Azure cloud services - https://docs.microsoft.com/ko-kr/windows/mixed-
 
 Azure anchor get started - https://docs.microsoft.com/ko-kr/azure/spatial-anchors/quickstarts/get-started-android?tabs=azure-portal%2Copenproject-java
 
-Azure spatial anchor relationshop - https://docs.microsoft.com/ko-kr/azure/spatial-anchors/concepts/anchor-relationships-way-finding
+Azure spatial anchor relationship - https://docs.microsoft.com/ko-kr/azure/spatial-anchors/concepts/anchor-relationships-way-finding
 
-Obj importer - http://wiki.unity3d.com/index.php?title=ObjImporter
+spatial-mapping(공간 매핑) - https://docs.microsoft.com/ko-kr/windows/mixed-reality/design/spatial-mapping
+
+Obj importer(3d model importer) - http://wiki.unity3d.com/index.php?title=ObjImporter
