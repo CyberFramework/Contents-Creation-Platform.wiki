@@ -1,5 +1,13 @@
 # version control
 
+## MRTK
+
+설치 지침은 MRTK 및 Unity 릴리스의 안정적인 최신 조합인 **MRTK 2.6.1** 및 **Unity 2019.4 LTS** 를 대상으로 합니다.
+
+MRTK 다운로드: https://www.microsoft.com/en-us/download/details.aspx?id=102778
+MRTK를 사용한 유니티 초기 MR 환경 설정: https://docs.microsoft.com/ko-kr/windows/mixed-reality/develop/unity/tutorials/mr-learning-base-02?tabs=winxr
+
+
 ## Azure Spatial Anchors를 사용하여 Unity에서 빌드
 ref: https://docs.microsoft.com/ko-kr/azure/spatial-anchors/unity-overview
 
@@ -18,6 +26,7 @@ ARKit XR 플러그 인(iOS 디바이스 지원): 4.0.12
 
 _Azure Spatial Anchors SDK 버전 2.8 이하는 Unity XR 플러그 인 프레임워크를 지원하지 않으며 다음 패키지를 사용하여 Unity 2019.4(LTS)에서 구성해야 합니다._
 
+** 현재 자습서에서 권장하는 버전 **
 AR Foundation: 3.1.3
 
 Windows Mixed Reality(HoloLens 디바이스 지원): 4.2.1
@@ -25,6 +34,9 @@ Windows Mixed Reality(HoloLens 디바이스 지원): 4.2.1
 ARCore XR 플러그 인(Android 디바이스 지원): 3.1.3
 
 ARKit XR 플러그 인(iOS 디바이스 지원): 3.1.3
+
+
+_Azure Spatial Anchors SDK 다운로드 페이지: https://dev.azure.com/aipmr/MixedReality-Unity-Packages/_packaging?_a=package&feed=Unity-packages&package=com.microsoft.azure.spatial-anchors-sdk.core&protocolType=Npm&version=2.10.0-preview.1&view=versions_
 
 ## 빠른 시작: Azure Spatial Anchors를 사용하는 Unity HoloLens 앱 만들기
 
