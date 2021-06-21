@@ -4,6 +4,8 @@
 
 설치 지침은 MRTK 및 Unity 릴리스의 안정적인 최신 조합인 **MRTK 2.6.1** 및 **Unity 2019.4 LTS** 를 대상으로 합니다.
 
+Unity 2019.4 LTS 설치: https://docs.microsoft.com/ko-kr/windows/mixed-reality/develop/unity/choosing-unity-version
+
 MRTK 다운로드: https://www.microsoft.com/en-us/download/details.aspx?id=102778
 
 MRTK를 사용한 유니티 초기 MR 환경 설정: https://docs.microsoft.com/ko-kr/windows/mixed-reality/develop/unity/tutorials/mr-learning-base-02?tabs=winxr
