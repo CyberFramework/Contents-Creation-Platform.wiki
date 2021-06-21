@@ -28,6 +28,7 @@ ARKit XR 플러그 인(iOS 디바이스 지원): 4.0.12
 _Azure Spatial Anchors SDK 버전 2.8 이하는 Unity XR 플러그 인 프레임워크를 지원하지 않으며 다음 패키지를 사용하여 Unity 2019.4(LTS)에서 구성해야 합니다._
 
 ** 현재 자습서에서 권장하는 버전 **
+
 AR Foundation: 3.1.3
 
 Windows Mixed Reality(HoloLens 디바이스 지원): 4.2.1
