@@ -65,6 +65,8 @@ HoloLens의 최신 릴리스로 업데이트하려면 설정 앱을 열고 업�
 
 앱에서 Windows Mixed Reality SDK 의 Virtual Reality Supported(가상 현실 지원)를 사용하도록 설정해야 합니다. 이 설정은 빌드 설정 > 플레이어 설정 > XR 설정 에 있습니다.
 
+튜토리얼 에셋 최신 릴리즈: https://github.com/microsoft/MixedRealityLearning/releases/
+
 ## 빠른 시작: Azure Spatial Anchors를 사용하여 Unity Android 앱 만들기
 
 ref: https://docs.microsoft.com/ko-kr/azure/spatial-anchors/quickstarts/get-started-unity-android?tabs=azure-portal
