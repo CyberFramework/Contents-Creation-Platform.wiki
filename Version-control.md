@@ -10,7 +10,7 @@ MRTK 다운로드: https://www.microsoft.com/en-us/download/details.aspx?id=1027
 
 MRTK를 사용한 유니티 초기 MR 환경 설정: https://docs.microsoft.com/ko-kr/windows/mixed-reality/develop/unity/tutorials/mr-learning-base-02?tabs=winxr
 
-**!! Azure Spatial Anchor가 2019버전 미지원이라 2020.3으로 해야함. 위 링크는 설치법만 참고 !!**
+**!! Azure Spatial Anchor가 2019버전에서 호환성 이슈가 있어서 2020.3으로 해야함. 위 링크는 설치법만 참고 !!**
 
 관련내용: https://docs.microsoft.com/ko-kr/windows/mixed-reality/develop/unity/choosing-unity-version
 
