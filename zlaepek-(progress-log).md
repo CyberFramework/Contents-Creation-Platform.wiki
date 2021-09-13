@@ -1,10 +1,16 @@
-2021-06-23
+### 2021-06-23
+
 https://github.com/Azure/azure-spatial-anchors-samples
+
 :azure-spatial-anchor-sample download
+
 (todo) 샘플 코드 다운로드, azure cloud 어떻게 사용하는 지 확인
 
-2021-09-13
+
+### 2021-09-13
+
 (done) sharing service API
+
 https://zlaepek.azurewebsites.net/swagger/index.html
 - azure cosmos DB에 저장되어 있는 anchor를 device간 sharing 할 수 있도록 하는 API, web app
 
