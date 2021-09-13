@@ -16,6 +16,9 @@ https://zlaepek.azurewebsites.net/swagger/index.html
 
 
 (done) android sharing device sample app
+
+3번샘플 실행
+
 - anchor를 device간 sharing sample for android
 
 
