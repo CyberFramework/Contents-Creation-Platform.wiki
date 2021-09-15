@@ -28,6 +28,29 @@ https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?
 
 :무료 asset 사용 시도, unity 상에서는 잘 작동되나, android bulid version에서는 안됨
 
-     1. 이 asset을 사용하여 android, hololens에서 사용 가능하게 만든다
+     1. (trying) 이 asset을 사용하여 android, hololens에서 사용 가능하게 만든다
 
      2. 모든 환경에서 잘 작동하는 asset을 찾는다
+
+
+### 2021-09-15
+
+
+(todo) 
+
+     1. (ing) running time중 3D model을 불러올 수 있도록 한다
+
+     2. AWS cloud에 3D model을 azure spatial anchor의 키와 매칭하여 업로드를 한다
+
+     3. 업로드한 model들을 azure spatial anchor의 키에 맞게 프로그램 내애서 불러올 수 있도록 한다
+
+     4. host가 물체와 interaction함으로써 수정된 정보(위치, 크기 등)을 AWS cloud에 업데이트 할 수 있도록 한다
+
+     5. 같은 anchor를 보고 있는 client 역시 동일한 물체 상태를 볼 수 있도록, AWS cloud와 프로그램을 동기화 해준다
+
+     -----------
+     (시간이 된다면 추가작업)
+
+
+     1. host의 변경 (host만 interaction 할수 있다는 점을 보안하기 위해, host를 다른 사용자에게 이전하는 기능)
+
