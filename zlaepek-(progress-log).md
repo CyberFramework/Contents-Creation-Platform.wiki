@@ -54,3 +54,9 @@ https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?
 
      1. host의 변경 (host만 interaction 할수 있다는 점을 보안하기 위해, host를 다른 사용자에게 이전하는 기능)
 
+
+### 2021-09-15
+
+(todo) anchor sharing device sample app - hololens ver 빌드 후 별도 테스트 필요
+
+
