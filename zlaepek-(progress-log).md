@@ -21,6 +21,8 @@ https://zlaepek.azurewebsites.net/swagger/index.html
 3번샘플 실행
 
 - anchor를 device간 sharing sample for android
+![KakaoTalk_20210913_123609454](https://user-images.githubusercontent.com/69634389/134849853-722d29fc-20cc-4d7f-bdc0-a0afab7bcba5.jpg)
+
 
 
 (ing) running time 3D model importer 다운로드
