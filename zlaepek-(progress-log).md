@@ -13,6 +13,7 @@ https://github.com/Azure/azure-spatial-anchors-samples
 
 https://zlaepek.azurewebsites.net/swagger/index.html
 - azure cosmos DB에 저장되어 있는 anchor를 device간 sharing 할 수 있도록 하는 API, web app
+![캡처](https://user-images.githubusercontent.com/69634389/134849739-90a7010c-5bb7-4476-ae3c-eba03dbef7f5.PNG)
 
 
 (done) android sharing device sample app
