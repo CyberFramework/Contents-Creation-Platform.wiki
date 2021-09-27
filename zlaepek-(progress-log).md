@@ -1,47 +1,39 @@
 ### 2021-06-23
 
-https://github.com/Azure/azure-spatial-anchors-samples
-
-:azure-spatial-anchor-sample download
-
-(todo) 샘플 코드 다운로드, azure cloud 어떻게 사용하는 지 확인
+https://github.com/Azure/azure-spatial-anchors-samples</br>
+:azure-spatial-anchor-sample download</br>
+(~~todo~~ done) 샘플 코드 다운로드, azure cloud 어떻게 사용하는 지 확인
 
 
 ### 2021-09-13
 
-(done) sharing service API
-
-https://zlaepek.azurewebsites.net/swagger/index.html
-- azure cosmos DB에 저장되어 있는 anchor를 device간 sharing 할 수 있도록 하는 API, web app
+(done) sharing service API</br>
+https://zlaepek.azurewebsites.net/swagger/index.html</br>
+- azure cosmos DB에 저장되어 있는 anchor를 device간 sharing 할 수 있도록 하는 API, web app</br>
 ![캡처](https://user-images.githubusercontent.com/69634389/134849739-90a7010c-5bb7-4476-ae3c-eba03dbef7f5.PNG)
 
 
-(done) android sharing device sample app
-
-3번샘플 실행
-
-- anchor를 device간 sharing sample for android
+(done) android sharing device sample app</br>
+3번샘플 실행</br>
+- anchor를 device간 sharing sample for android</br>
 ![KakaoTalk_20210913_123609454](https://user-images.githubusercontent.com/69634389/134849853-722d29fc-20cc-4d7f-bdc0-a0afab7bcba5.jpg)
 
 
 
-(ing) running time 3D model importer 다운로드
+(~~ing~~ done) running time 3D model importer 다운로드</br>
+https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?locale=ko-KR</br>
+:무료 asset 사용 시도, unity 상에서는 잘 작동되나, android bulid version에서는 안됨</br>
 
-https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?locale=ko-KR
-
-:무료 asset 사용 시도, unity 상에서는 잘 작동되나, android bulid version에서는 안됨
-
-     1. (trying) 이 asset을 사용하여 android, hololens에서 사용 가능하게 만든다
-
+     1. (trying) 이 asset을 사용하여 android, hololens에서 사용 가능하게 만든다</br>
      2. 모든 환경에서 잘 작동하는 asset을 찾는다
 
 
 ### 2021-09-15
 
 
-(todo) 
-
-     1. (ing) running time중 3D model을 불러올 수 있도록 한다
+(todo)</br>
+     1. (~~ing~~done) running time중 3D model을 불러올 수 있도록 한다 </br>
+     1.1 홀로렌즈 상에서 작동되는 코드인지 확인한다 
 
      2. AWS cloud에 3D model을 azure spatial anchor의 키와 매칭하여 업로드를 한다
 
