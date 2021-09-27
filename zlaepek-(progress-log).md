@@ -31,7 +31,7 @@ https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?
 ### 2021-09-15
 
 
-(todo)</br>
+(todo)<br>
      1. (~~ing~~done) running time중 3D model을 불러올 수 있도록 한다 <br>
      1.1 홀로렌즈 상에서 작동되는 코드인지 확인한다 
 
