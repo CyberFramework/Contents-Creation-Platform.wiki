@@ -60,3 +60,5 @@ https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?
 (todo) anchor sharing device sample app - hololens ver 빌드 후 별도 테스트 필요
 
 
+### 2021-09-27
+![3 shareModel](https://user-images.githubusercontent.com/69634389/134849212-b88faf80-0c46-4a83-8cfb-7f49254f1725.png)
