@@ -61,4 +61,11 @@ https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?
 
 
 ### 2021-09-27
+
 ![3 shareModel](https://user-images.githubusercontent.com/69634389/134849212-b88faf80-0c46-4a83-8cfb-7f49254f1725.png)
+
+(done) running time 3D model importer 작동
+ 
+    - pc, mobile 작동확인, 홀로렌즈 확인 필요
+
+(todo) check 작동 of running time 3D model importer on hololens 
