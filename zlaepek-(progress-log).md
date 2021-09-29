@@ -64,3 +64,9 @@ https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?
     - pc, mobile 작동확인, 홀로렌즈 확인 필요
 
 (todo) check 작동 of running time 3D model importer on hololens 
+
+
+### 2021-09-28
+
+(ing) rotation, scale, transform 적용
+서버에서 정보를 받아와서 적용하는 것 구현
