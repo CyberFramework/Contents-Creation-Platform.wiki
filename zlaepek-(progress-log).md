@@ -70,3 +70,11 @@ https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?
 
 (ing) rotation, scale, transform 적용
 서버에서 정보를 받아와서 적용하는 것 구현
+
+
+### 2021-09-30
+
+(done) 3d model upload (기존 url링크 활용)<br>
+(todo) datatable type으로 select하여 활용방법
+![blueprint](https://user-images.githubusercontent.com/69634389/135455080-2d2d357f-fa14-44c6-b545-5005d2e3badf.PNG)
+blue print 작성
