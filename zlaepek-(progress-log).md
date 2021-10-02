@@ -81,4 +81,4 @@ blue print 작성
 
 
 ### 2021-10-02
-(done) upload "objfile runtime importer, aws instance server database editing sample code using mySQL" - sql_objloader.unitypackage
+(done) upload "objfile runtime importer, aws instance server database query (mySQL)" - sql_objloader.unitypackage
