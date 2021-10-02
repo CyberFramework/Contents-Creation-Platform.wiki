@@ -78,3 +78,7 @@ https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?
 (todo) datatable type으로 select하여 활용방법
 ![blueprint](https://user-images.githubusercontent.com/69634389/135455080-2d2d357f-fa14-44c6-b545-5005d2e3badf.PNG)
 blue print 작성
+
+
+### 2021-10-02
+(done) upload "objfile runtime importer, aws instance server database editing sample code using mySQL" - sql_objloader.unitypackage
