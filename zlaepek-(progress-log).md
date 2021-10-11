@@ -68,7 +68,7 @@ https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?
 
 ### 2021-09-28
 
-(ing) rotation, scale, transform 적용
+(~~ing~~ done) rotation, scale, transform 적용
 서버에서 정보를 받아와서 적용하는 것 구현
 
 
@@ -82,3 +82,10 @@ blue print 작성
 
 ### 2021-10-02
 (done) upload "objfile runtime importer, aws instance server database query (mySQL)" - sql_objloader.unitypackage
+!주의) 빌드시 edit-> project setting-> grapics-> always included shader(?)-> 에서 standard(괄호 있는 셰이더) 를 포함해 줘야 빌드한 프로젝트에서 실행할 수 있음
+
+### 2021-10-10
+회의 진행: 
+objfile runtime importer (r, s, p) 수정 코드 전달완료, 
+(todo) 수요일 회의 전까지 runtime obj importer와 mrtk interaction code합체한 샘플 테스트 (복수의 android 기기간 model 위치 싱크 테스트) 
+(ing) hololens test용 프로젝트 및 개발환경 세팅
