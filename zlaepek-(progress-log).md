@@ -81,5 +81,11 @@ blue print 작성
 ### 2021-10-10
 ####회의 진행: <br>
 objfile runtime importer (r, s, p) 수정 코드 전달완료, <br>
-(todo) 수요일 회의 전까지 runtime obj importer와 mrtk interaction code합체한 샘플 테스트 (복수의 android 기기간 model 위치 싱크 테스트) <br>
+(~~todo~~ fail) 수요일 회의 전까지 runtime obj importer와 mrtk interaction code합체한 샘플 테스트 (복수의 android 기기간 model 위치 싱크 테스트) <br>
+  - 생각보다 android의 정확도가 낮아 판별할 수 없음 (r,s,p) 중 p만 적용된 코드를 받음... <br>
 (ing) hololens test용 프로젝트 및 개발환경 세팅 <br>
+
+### 2021-10-12
+(ing) hololens setting중 error발견
+
+!주의) https://github.com/microsoft/MixedRealityToolkit-Unity/issues/8839 홀로렌즈 빌드시 error발생 -> 이대로 하면 해결
