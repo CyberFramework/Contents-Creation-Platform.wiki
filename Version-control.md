@@ -90,6 +90,6 @@ MRTK 유니티 설정
 
 https://docs.microsoft.com/ko-kr/learn/modules/mixed-reality-toolkit-project-unity/
 
-ASA 안드로이드 설정
+안드로이드 설정 (현재 OpenXR과 버전 호환이 안 되는 이슈가 있음)
 
 https://docs.microsoft.com/ko-kr/windows/mixed-reality/mrtk-unity/supported-devices/using-ar-foundation?view=mrtkunity-2021-05
