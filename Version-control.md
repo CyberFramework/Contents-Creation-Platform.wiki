@@ -83,3 +83,13 @@ macOS에서 실행하는 경우 HomeBrew를 통해 Git이 설치됩니다. 터�
 개발자 사용 및 ARCore 지원 Android 디바이스.
 
 컴퓨터가 Android 디바이스와 통신하려면 추가 디바이스 드라이버가 필요할 수 있습니다. 추가 정보 및 지침은 여기를 참조하세요.
+
+## 21.10.18 프로젝트 설정
+
+MRTK 유니티 설정
+
+https://docs.microsoft.com/ko-kr/learn/modules/mixed-reality-toolkit-project-unity/
+
+ASA 안드로이드 설정
+
+https://docs.microsoft.com/ko-kr/windows/mixed-reality/mrtk-unity/supported-devices/using-ar-foundation?view=mrtkunity-2021-05
