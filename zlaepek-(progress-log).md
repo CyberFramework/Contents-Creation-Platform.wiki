@@ -88,4 +88,24 @@ objfile runtime importer (r, s, p) 수정 코드 전달완료, <br>
 ### 2021-10-12
 (ing) hololens setting중 error발견
 
-!주의) https://github.com/microsoft/MixedRealityToolkit-Unity/issues/8839 홀로렌즈 빌드시 error발생 -> 이대로 하면 해결
+!주의) https://github.com/microsoft/MixedRealityToolkit-Unity/issues/8839 홀로렌즈 빌드시 error발생 -> 이대로 하면 해결<br>
+
+
+### 2021-10-23
+(ing hololens2 성능 테스트용 빌드 순서 작성)<br>
+"Use Azure Spatial Anchors to anchor objects in the real world"<br>
+ - https://docs.microsoft.com/ko-kr/learn/modules/azure-spatial-anchors-tutorials/<br>
+    사전준비
+    A Windows 10 PC configured with the correct tools<br>
+    Windows 10 SDK 10.0.18362.0 or later<br>
+    A HoloLens 2 device configured for development<br>
+    Unity Hub with Unity 2020.3.X/2019.4.X installed and the Universal Windows Platform Build Support module added<br>
+    Set up a mixed reality project in Unity module<br>
+    
+    
+    
+    
+    
+    
+    
+    
