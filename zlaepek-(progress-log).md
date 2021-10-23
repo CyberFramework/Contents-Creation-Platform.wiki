@@ -115,15 +115,21 @@ objfile runtime importer (r, s, p) 수정 코드 전달완료, <br>
 
    >Set up a mixed reality project in Unity module<br>
    >   >- https://docs.microsoft.com/en-us/learn/modules/mixed-reality-toolkit-project-unity/<br>
+        0. 사전준비
         A Windows 10 PC configured with the correct tools<br>
         Windows 10 SDK 10.0.18362.0 or later<br>
         _**Unity Hub with Unity 2019.4.X installed<br>**_
-        Mixed Reality Feature Tool<br>
-        Basic familiarity with Unity - interface, scene creation, package import, addition of GameObjects to a scene<br>
+        Mixed Reality Feature Tool<br> (home:done)
+        Basic familiarity with Unity - interface, scene creation, package import, addition of GameObjects to a scene<br> (??)
+
+        1. introduction
 ------------------------------------------------------------------------------------------
     Mixed Reality Feature Tool<br>
     Basic familiarity with Unity - interface, scene creation, package import, addition of GameObjects to a scene<br>
     Completed the Create a Spatial Anchors resource section of the Quickstart: Create a Unity HoloLens app that uses Azure Spatial Anchors tutorial<br>
+
+
+    
 
 이 모듈은 이러한 학습 경로의 일부입니다.<br>
 HoloLens 2 fundamentals: develop mixed reality applications<br>
