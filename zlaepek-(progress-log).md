@@ -96,7 +96,7 @@ objfile runtime importer (r, s, p) 수정 코드 전달완료, <br>
 "Use Azure Spatial Anchors to anchor objects in the real world"<br>
  - https://docs.microsoft.com/ko-kr/learn/modules/azure-spatial-anchors-tutorials/<br>
 
-    사전준비<br>
+>    사전준비<br>
     A Windows 10 PC configured with the correct tools<br>
         - https://docs.microsoft.com/en-us/windows/mixed-reality/develop/install-the-tools<br>
         (using unity)
