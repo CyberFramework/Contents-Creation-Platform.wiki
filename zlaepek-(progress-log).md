@@ -96,25 +96,25 @@ objfile runtime importer (r, s, p) 수정 코드 전달완료, <br>
 "Use Azure Spatial Anchors to anchor objects in the real world"<br>
  - https://docs.microsoft.com/ko-kr/learn/modules/azure-spatial-anchors-tutorials/<br>
 
-    >사전준비<br>
+   >사전준비<br>
     A Windows 10 PC configured with the correct tools<br>
-        >- https://docs.microsoft.com/en-us/windows/mixed-reality/develop/install-the-tools<br>
+   >   >- https://docs.microsoft.com/en-us/windows/mixed-reality/develop/install-the-tools<br>
         (using unity)
         Windows 10 - (home:done)
         Visual Studio 2019 (16.8 이상) - (home:16.9.3)
-            >C++를 사용한 데스크톱 개발 (home:done)
+   >   >   >C++를 사용한 데스크톱 개발 (home:done)
             UWP(유니버설 Windows 플랫폼) 개발 (home:done)
-                >Windows 10 SDK 버전 10.0.19041.0 또는 10.0.18362.0 (home:둘다 추가함)
+   >   >   >   >Windows 10 SDK 버전 10.0.19041.0 또는 10.0.18362.0 (home:둘다 추가함)
                 USB 장치 연결(USB를 통해 HoloLens 배포/디버깅에 필요) (home:done)
                 C++(v142) 유니버설 Windows 플랫폼 도구(유니티 사용 시 필요) HoloLens(1세대) (home:1세대 아니지만)
-            Unity를 사용한 게임 개발( Unity 를 사용할 계획인 경우 ) (home:done)
+   >   >   >Unity를 사용한 게임 개발( Unity 를 사용할 계획인 경우 ) (home:done)
             
-    Windows 10 SDK 10.0.18362.0 or later<br> (home:10.0.19041.0 또는 10.0.18362.0 둘다 추가함)
+   >Windows 10 SDK 10.0.18362.0 or later<br> (home:10.0.19041.0 또는 10.0.18362.0 둘다 추가함)
     A HoloLens 2 device configured for development<br> .................................................................................
     <span style="color:yellow">Unity Hub with Unity 2020.3.X/2019.4.X installed and the Universal Windows Platform Build Support module added<br> (home:2020.3.6f1, UWP module)</span>
 
-    Set up a mixed reality project in Unity module<br>
-        - https://docs.microsoft.com/en-us/learn/modules/mixed-reality-toolkit-project-unity/<br>
+   >Set up a mixed reality project in Unity module<br>
+   >   >- https://docs.microsoft.com/en-us/learn/modules/mixed-reality-toolkit-project-unity/<br>
         A Windows 10 PC configured with the correct tools<br>
         Windows 10 SDK 10.0.18362.0 or later<br>
         <span style="color:yellow">Unity Hub with Unity 2019.4.X installed<br></span>
