@@ -95,8 +95,20 @@ objfile runtime importer (r, s, p) 수정 코드 전달완료, <br>
 (ing hololens2 성능 테스트용 빌드 순서 작성)<br>
 "Use Azure Spatial Anchors to anchor objects in the real world"<br>
  - https://docs.microsoft.com/ko-kr/learn/modules/azure-spatial-anchors-tutorials/<br>
-    사전준비
+
+    사전준비<br>
     A Windows 10 PC configured with the correct tools<br>
+        - https://docs.microsoft.com/en-us/windows/mixed-reality/develop/install-the-tools<br>
+        (using unity)
+        Windows 10
+        Visual Studio 2019 (16.8 이상)
+            C++를 사용한 데스크톱 개발
+            UWP(유니버설 Windows 플랫폼) 개발
+                Windows 10 SDK 버전 10.0.19041.0 또는 10.0.18362.0
+                USB 장치 연결(USB를 통해 HoloLens 배포/디버깅에 필요)
+                C++(v142) 유니버설 Windows 플랫폼 도구(유니티 사용 시 필요) HoloLens(1세대 )
+            Unity를 사용한 게임 개발( Unity 를 사용할 계획인 경우 )
+            
     Windows 10 SDK 10.0.18362.0 or later<br>
     A HoloLens 2 device configured for development<br>
     Unity Hub with Unity 2020.3.X/2019.4.X installed and the Universal Windows Platform Build Support module added<br>
@@ -105,6 +117,9 @@ objfile runtime importer (r, s, p) 수정 코드 전달완료, <br>
     Basic familiarity with Unity - interface, scene creation, package import, addition of GameObjects to a scene<br>
     Completed the Create a Spatial Anchors resource section of the Quickstart: Create a Unity HoloLens app that uses Azure Spatial Anchors tutorial<br>
     
+에뮬레이터 시작에 대한 내용<br>
+https://docs.microsoft.com/en-us/windows/mixed-reality/develop/advanced-concepts/using-the-hololens-emulator<br>
+Hyper-V 를 지원해야함<br>
     
     
     
