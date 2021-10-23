@@ -100,7 +100,7 @@ objfile runtime importer (r, s, p) 수정 코드 전달완료, <br>
     A Windows 10 PC configured with the correct tools<br>
         - https://docs.microsoft.com/en-us/windows/mixed-reality/develop/install-the-tools<br>
         (using unity)
-        Windows 10
+        Windows 10 - (home:done)
         Visual Studio 2019 (16.8 이상) - (home:16.9.3)
             C++를 사용한 데스크톱 개발 (home:done)
             UWP(유니버설 Windows 플랫폼) 개발 (home:done)
@@ -109,10 +109,18 @@ objfile runtime importer (r, s, p) 수정 코드 전달완료, <br>
                 C++(v142) 유니버설 Windows 플랫폼 도구(유니티 사용 시 필요) HoloLens(1세대) (home:1세대 아니지만)
             Unity를 사용한 게임 개발( Unity 를 사용할 계획인 경우 ) (home:done)
             
-    Windows 10 SDK 10.0.18362.0 or later<br>
-    A HoloLens 2 device configured for development<br>
-    Unity Hub with Unity 2020.3.X/2019.4.X installed and the Universal Windows Platform Build Support module added<br>
-    Set up a mixed reality project in Unity module<br>    
+    Windows 10 SDK 10.0.18362.0 or later<br> (home:10.0.19041.0 또는 10.0.18362.0 둘다 추가함)
+    A HoloLens 2 device configured for development<br> .................................................................................
+    <span style="color:yellow">Unity Hub with Unity 2020.3.X/2019.4.X installed and the Universal Windows Platform Build Support module added<br> (home:2020.3.6f1, UWP module)</span>
+
+    Set up a mixed reality project in Unity module<br>
+        - https://docs.microsoft.com/en-us/learn/modules/mixed-reality-toolkit-project-unity/<br>
+        A Windows 10 PC configured with the correct tools<br>
+        Windows 10 SDK 10.0.18362.0 or later<br>
+        <span style="color:yellow">Unity Hub with Unity 2019.4.X installed<br></span>
+        Mixed Reality Feature Tool<br>
+        Basic familiarity with Unity - interface, scene creation, package import, addition of GameObjects to a scene<br>
+------------------------------------------------------------------------------------------
     Mixed Reality Feature Tool<br>
     Basic familiarity with Unity - interface, scene creation, package import, addition of GameObjects to a scene<br>
     Completed the Create a Spatial Anchors resource section of the Quickstart: Create a Unity HoloLens app that uses Azure Spatial Anchors tutorial<br>
