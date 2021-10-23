@@ -101,13 +101,13 @@ objfile runtime importer (r, s, p) 수정 코드 전달완료, <br>
         - https://docs.microsoft.com/en-us/windows/mixed-reality/develop/install-the-tools<br>
         (using unity)
         Windows 10
-        Visual Studio 2019 (16.8 이상)
-            C++를 사용한 데스크톱 개발
-            UWP(유니버설 Windows 플랫폼) 개발
-                Windows 10 SDK 버전 10.0.19041.0 또는 10.0.18362.0
-                USB 장치 연결(USB를 통해 HoloLens 배포/디버깅에 필요)
-                C++(v142) 유니버설 Windows 플랫폼 도구(유니티 사용 시 필요) HoloLens(1세대 )
-            Unity를 사용한 게임 개발( Unity 를 사용할 계획인 경우 )
+        Visual Studio 2019 (16.8 이상) - (home:16.9.3)
+            C++를 사용한 데스크톱 개발 (home:done)
+            UWP(유니버설 Windows 플랫폼) 개발 (home:done)
+                Windows 10 SDK 버전 10.0.19041.0 또는 10.0.18362.0 (home:둘다 추가함)
+                USB 장치 연결(USB를 통해 HoloLens 배포/디버깅에 필요) (home:done)
+                C++(v142) 유니버설 Windows 플랫폼 도구(유니티 사용 시 필요) HoloLens(1세대) (home:1세대 아니지만)
+            Unity를 사용한 게임 개발( Unity 를 사용할 계획인 경우 ) (home:done)
             
     Windows 10 SDK 10.0.18362.0 or later<br>
     A HoloLens 2 device configured for development<br>
@@ -116,6 +116,9 @@ objfile runtime importer (r, s, p) 수정 코드 전달완료, <br>
     Mixed Reality Feature Tool<br>
     Basic familiarity with Unity - interface, scene creation, package import, addition of GameObjects to a scene<br>
     Completed the Create a Spatial Anchors resource section of the Quickstart: Create a Unity HoloLens app that uses Azure Spatial Anchors tutorial<br>
+
+이 모듈은 이러한 학습 경로의 일부입니다.<br>
+HoloLens 2 fundamentals: develop mixed reality applications<br>
     
 에뮬레이터 시작에 대한 내용<br>
 https://docs.microsoft.com/en-us/windows/mixed-reality/develop/advanced-concepts/using-the-hololens-emulator<br>
