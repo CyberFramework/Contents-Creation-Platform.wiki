@@ -100,11 +100,10 @@ objfile runtime importer (r, s, p) 수정 코드 전달완료, <br>
     Windows 10 SDK 10.0.18362.0 or later<br>
     A HoloLens 2 device configured for development<br>
     Unity Hub with Unity 2020.3.X/2019.4.X installed and the Universal Windows Platform Build Support module added<br>
-    Set up a mixed reality project in Unity module<br>
-    
-    
-    
-    
+    Set up a mixed reality project in Unity module<br>    
+    Mixed Reality Feature Tool<br>
+    Basic familiarity with Unity - interface, scene creation, package import, addition of GameObjects to a scene<br>
+    Completed the Create a Spatial Anchors resource section of the Quickstart: Create a Unity HoloLens app that uses Azure Spatial Anchors tutorial<br>
     
     
     
