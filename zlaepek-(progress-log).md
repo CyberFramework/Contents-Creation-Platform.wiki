@@ -34,7 +34,7 @@ https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?
 (todo)<br>
 
      1. (~~ing~~done) running time중 3D model을 불러올 수 있도록 한다 <br>
-     1.1 홀로렌즈 상에서 작동되는 코드인지 확인한다 <br>
+     1.1 (done) 홀로렌즈 상에서 작동되는 코드인지 확인한다 <br>
      2. AWS cloud에 3D model을 azure spatial anchor의 키와 매칭하여 업로드를 한다 <br>
      3. 업로드한 model들을 azure spatial anchor의 키에 맞게 프로그램 내애서 불러올 수 있도록 한다 <br>
      4. host가 물체와 interaction함으로써 수정된 정보(위치, 크기 등)을 AWS cloud에 업데이트 할 수 있도록 한다 <br>
@@ -49,7 +49,7 @@ https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?
 
 ### 2021-09-15
 
-(todo) anchor sharing device sample app - hololens ver 빌드 후 별도 테스트 필요<br>
+(~~todo~~ done) anchor sharing device sample app - hololens ver 빌드 후 별도 테스트 필요<br>
 
 
 ### 2021-09-27
@@ -57,7 +57,7 @@ https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?
 ![3 shareModel](https://user-images.githubusercontent.com/69634389/134849212-b88faf80-0c46-4a83-8cfb-7f49254f1725.png)
 (done) running time 3D model importer 작동<br>
     - pc, mobile 작동확인, 홀로렌즈 확인 필요<br>
-(todo) check 작동 of running time 3D model importer on hololens<br>
+(~~todo~~ done) check 작동 of running time 3D model importer on hololens<br>
 
 
 ### 2021-09-28
@@ -83,13 +83,22 @@ blue print 작성
 objfile runtime importer (r, s, p) 수정 코드 전달완료, <br>
 (~~todo~~ fail) 수요일 회의 전까지 runtime obj importer와 mrtk interaction code합체한 샘플 테스트 (복수의 android 기기간 model 위치 싱크 테스트) <br>
   - 생각보다 android의 정확도가 낮아 판별할 수 없음 (r,s,p) 중 p만 적용된 코드를 받음... <br>
-(ing) hololens test용 프로젝트 및 개발환경 세팅 <br>
+(fail) hololens test용 프로젝트 및 개발환경 세팅 <br>
 
 ### 2021-10-12
-(ing) hololens setting중 error발견
+(fail) hololens setting중 error발견
 
 !주의) https://github.com/microsoft/MixedRealityToolkit-Unity/issues/8839 홀로렌즈 빌드시 error발생 -> 이대로 하면 해결<br>
 
 
 ### 2021-10-23
-(ing) hololens2 빌드 테스트 순서 작성 - 원격으로 작업이 힘들기 때문에 집 데탑에 먼저 실험중
+(fail) hololens2 빌드 테스트 순서 작성 - 원격으로 작업이 힘들기 때문에 집 데탑에 먼저 실험 중
+
+
+### 2021-11-25
+aws instance로 좌표값 업데이트 가능 확인 (float간의 오차)
+개발환경 세팅 안됨... -> 분업화 하기로 함
+![KakaoTalk_20211125_140909874](https://user-images.githubusercontent.com/69634389/143385256-1cfcdbf7-06c4-4eb6-a024-bb0279e793da.png)
+
+
+(todo) aws server 디자인 -> anchor 좌표 상대인지 절대인지 확인해주시면 (anchor - model값 저장하든 어떻게 해보기로)
