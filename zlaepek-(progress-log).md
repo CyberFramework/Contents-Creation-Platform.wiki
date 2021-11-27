@@ -100,5 +100,10 @@ aws instance로 좌표값 업데이트 가능 확인 (float간의 오차)
 개발환경 세팅 안됨... -> 분업화 하기로 함
 ![KakaoTalk_20211125_140909874](https://user-images.githubusercontent.com/69634389/143385256-1cfcdbf7-06c4-4eb6-a024-bb0279e793da.png)
 
+(done) 실시간 통신 예시코드 공유
+(~~todo~~) aws server 디자인 -> anchor 좌표 상대인지 절대인지 확인해주시면 (anchor - model값 저장하든 어떻게 해보기로)
 
-(todo) aws server 디자인 -> anchor 좌표 상대인지 절대인지 확인해주시면 (anchor - model값 저장하든 어떻게 해보기로)
+### 2021-11-26
+(done) mySQL table 생성 및 공유 (git에도 공유)
+### 2021-11-27
+
