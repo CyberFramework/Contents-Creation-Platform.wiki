@@ -15,3 +15,5 @@
 # b) Application
 
 # c) Database
+
+# d) Entire Structure
