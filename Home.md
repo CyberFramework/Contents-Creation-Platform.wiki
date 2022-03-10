@@ -10,10 +10,10 @@ The goal of our graduation work is to provide an active and interactive metavers
  - 대표 이미지
 
 # Contents
-Overview - Motivation(배경), 개요
-Implementation - installation 환경, library등 api
-Demo - sample code, 실험 결과
-Etc - marketing plan, members
+1.Overview - Motivation(배경), 개요
+2.Implementation - installation 환경, library등 api
+3.Demo - sample code, 실험 결과
+4.Etc - marketing plan, members
 
 # Members
 [Microsoft Azure Special Anchor](https://docs.microsoft.com/ko-kr/azure/spatial-anchors/overview) is the core technology of our project. This technology makes it possible to share spatial coordinates of objects based on scanned information on the surrounding environment.
