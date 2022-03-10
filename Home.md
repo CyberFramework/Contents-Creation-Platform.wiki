@@ -11,10 +11,11 @@ The goal of our graduation work is to provide an active and interactive metavers
 
 # Contents
  1. Overview - Motivation background, Function & Key features, purpose & Expected Effect
- 2. Implementation - installation 환경, (requirement, tool, 기기스펙), library등 api(version), 
-    a) upload platform
-    b) application
-    c) database
+ 2. Implementation - installation 환경, (requirement, tool, 기기스펙), library등 api(version), <br>
+    a) upload platform<br>
+    b) application<br>
+    c) database<br>
+    d) Entire structure<br>
  3. Demo - sample code, 결과
  4. Etc - marketing plan, members
 
