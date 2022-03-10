@@ -18,7 +18,8 @@ The goal of our graduation work is to provide an active and interactive metavers
  3. Demo - sample code, 결과
  4. Etc - marketing plan, members
 
-# Members
+## Etc
+### Members
 [Microsoft Azure Special Anchor](https://docs.microsoft.com/ko-kr/azure/spatial-anchors/overview) is the core technology of our project. This technology makes it possible to share spatial coordinates of objects based on scanned information on the surrounding environment.
 
 The specific operation method makes the real space 3D mesh based on information such as distance and brightness calculated through the HoloLens, etc.,
