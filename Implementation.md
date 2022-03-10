@@ -2,7 +2,7 @@
 
 ## Installation Environment
 ### Tool
-### Device
+### Device Spec
 
 ## Library & api
 ### Requirement
