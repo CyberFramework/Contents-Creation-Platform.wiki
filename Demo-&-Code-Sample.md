@@ -18,6 +18,7 @@
 # Demo Result
 
 # Project Improvement
+Interaction Permissions:<br>
 Implementation of the current demo level due to circumstances such as development deadline and budget.<br>
 Currently, the first client accessing the content has the authority of the host, and only the host can interact with the object.<br>
-Problems as like processing the case where several people manipulate one object at the same time, we had no choice but to take the following implementation method, is expected that future research can improve it in the same way as transferring host rights to another person.
+Problems as like processing the case where several people manipulate one object at the same time, we had no choice but to take the following implementation method, is expected that future research can improve it in the same way as transferring host rights to another person.<br>
