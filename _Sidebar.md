@@ -5,5 +5,5 @@
  - [Application](https://github.com/CyberFramework/Contents-Creation-Platform/wiki/Implementation#b-application)
  - [Database](https://github.com/CyberFramework/Contents-Creation-Platform/wiki/Implementation#c-database)
  - [Entire Structure](https://github.com/CyberFramework/Contents-Creation-Platform/wiki/Implementation#d-entire-structure)
-## [Demo](https://github.com/CyberFramework/Contents-Creation-Platform/wiki/Demo)
+## [Demo & Code Sample](https://github.com/CyberFramework/Contents-Creation-Platform/wiki/Demo-&-Code-Sample)
 ## [Etc](https://github.com/CyberFramework/Contents-Creation-Platform/wiki#etc)
