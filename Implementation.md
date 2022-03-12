@@ -45,3 +45,15 @@ Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL
 # c) Database
 
 # d) Entire Structure
+![structure](https://user-images.githubusercontent.com/68338919/158006560-fdaac50e-e59f-4693-856c-c92573a9a276.png)
+
+
+The contents provider places the 3d models in the desired position.
+
+The models placed are divided into content names and uploaded to the server.
+Save through MySQL query according to each table.
+
+Host creates Anchor, a virtual space mark suitable for the real world, and brings up content based on this.
+You can experience the same thing as a real object through interactions such as rotation, movement, and enlargement of objects on the host.
+
+By observing the interaction of these hosts, the Client can share the same experience as the host.
