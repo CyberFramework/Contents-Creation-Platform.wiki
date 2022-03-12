@@ -2,20 +2,7 @@
 
 ## Installation Environment
 ### Tool
-Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL2CPP))
 
-
-**Packages**
- - ASA SDK Core 2.10.2
- - ASA SDK for Android 2.10.2
- - ASA SDK for Windows 2.10.2
- - Mixed Reality OpenXR Plugin 1.0.0
- - MRTK Foundation 2.7.2
- - MRTK Standard Assets 2.7.2
- - AR Foundation 4.1.7
- - ARCore XR Plugin 4.1.7
- - OpenXR Plugin 1.2.8
- - TextMeshPro 3.0.6
 
 ### Device Spec
 
@@ -37,6 +24,23 @@ Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL
 6. **Saved Object List Button** - Open the object list panel(4) and load objects list from the server.
 7. **Loaded Object List Button** - Displays a list of objects(2) in the current space.
 8. **UI Pin** - Hold the UI in place.
+
+## Development Environment
+### Tools
+Visual Studio 2019
+
+Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL2CPP))<br>
+>**Packages**
+ - ASA SDK Core 2.10.2
+ - ASA SDK for Android 2.10.2
+ - ASA SDK for Windows 2.10.2
+ - Mixed Reality OpenXR Plugin 1.0.0
+ - MRTK Foundation 2.7.2
+ - MRTK Standard Assets 2.7.2
+ - AR Foundation 4.1.7
+ - ARCore XR Plugin 4.1.7
+ - OpenXR Plugin 1.2.8
+ - TextMeshPro 3.0.6
 
 # c) Database
 
