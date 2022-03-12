@@ -1,18 +1,15 @@
 # a) Upload platform
 
-## Installation Environment
+## Development Environment
+
 ### Tool
+Visual Studio 2019<br>
+Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL2CPP))<br>
+>**Packages**
+ - TextMeshPro 3.0.4
 
-
-### Device Spec
-
-## Library & api
-### Requirement
-
-## Implement
-### Logic
-### Function & Feature
-
+### Library & api
+1. **Running time 3D obj-model importer** - [Runtime OBJ Importer (unity asset store)](https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?locale=ko-KR)
 
 # b) Application
 
@@ -41,6 +38,12 @@ Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL
  - ARCore XR Plugin 4.1.7
  - OpenXR Plugin 1.2.8
  - TextMeshPro 3.0.6
+
+### Library & api
+1. **Running time 3D obj-model importer** - [Runtime OBJ Importer (unity asset store)](https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?locale=ko-KR)
+
+### Device Spec
+Azure Spatial Anchors enables developers to build apps on HoloLens, on iOS devices with ARKit support, and on Android devices with ARCore support.
 
 # c) Database
 
