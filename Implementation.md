@@ -2,6 +2,21 @@
 
 ## Installation Environment
 ### Tool
+Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL2CPP))
+
+
+**Packages**
+ - ASA SDK Core 2.10.2
+ - ASA SDK for Android 2.10.2
+ - ASA SDK for Windows 2.10.2
+ - Mixed Reality OpenXR Plugin 1.0.0
+ - MRTK Foundation 2.7.2
+ - MRTK Standard Assets 2.7.2
+ - AR Foundation 4.1.7
+ - ARCore XR Plugin 4.1.7
+ - OpenXR Plugin 1.2.8
+ - TextMeshPro 3.0.6
+
 ### Device Spec
 
 ## Library & api
