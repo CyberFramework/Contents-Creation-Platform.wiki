@@ -33,4 +33,6 @@ but also share the MR experience with other users based on ASA technology. <br>
 
 ## Etc
 ### Members
-Kim min gyeong alice4813@naver.com [zlaepek](https://github.com/zlaepek)
+Kim min gyeong alice4813@naver.com / Git : [zlaepek](https://github.com/zlaepek)
+
+Jo min hyeok mhcho98@gmail.com / Git : [CyberFramework](https://github.com/CyberFramework)
