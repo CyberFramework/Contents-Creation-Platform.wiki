@@ -15,7 +15,7 @@
 
 
 # b) Application
-![capture](https://user-images.githubusercontent.com/68338919/158004917-7eddacc8-13c0-4479-b012-a8e33d668473.png)
+
 1. **How to Use** - The information on the program and how to use it are written.
 2. **Loaded Object List** - A list of currently retrieved objects is displayed. You can select the corresponding object by touching the name.
 3. **Object Loading Space** - The imported objects are displayed here.
@@ -45,8 +45,7 @@ Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL
 # c) Database
 
 # d) Entire Structure
-![structure](https://user-images.githubusercontent.com/68338919/158006560-fdaac50e-e59f-4693-856c-c92573a9a276.png)
-
+![structure](https://user-images.githubusercontent.com/68338919/158006693-65d81c4c-ec64-4f5c-ba78-56da3b123606.png)
 
 The contents provider places the 3d models in the desired position.
 
