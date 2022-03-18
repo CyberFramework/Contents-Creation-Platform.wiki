@@ -1,7 +1,13 @@
 # a) Upload platform
 
-## Development Environment
+1. **Add 3D model button** - Button to add 3d model to content to be produced
+2. **Sample 3D model list** - List of default models provided by the app for functional testing
+3. **Saved Object List Button** - List of models loaded into the content
+4. **Loading panel** - It takes a long time to load the model, a loading panel to make the user to wait
+5. **Object Editor** - The selected object may be edited. Currently, size, position, and rotation can be edited through a scroll bar.
+6. **Contents save** - Add name to new contents, and upload to server to share
 
+## Development Environment
 ### Tool
 Visual Studio 2019<br>
 Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL2CPP))<br>
@@ -49,6 +55,7 @@ AWS EC2
 > instance
 > - public IPv4 address: 3.34.191.6
 
+MySQL
 
 # d) Entire Structure
 ![structure](https://user-images.githubusercontent.com/68338919/158006693-65d81c4c-ec64-4f5c-ba78-56da3b123606.png)
