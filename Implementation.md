@@ -6,7 +6,7 @@
 Visual Studio 2019<br>
 Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL2CPP))<br>
 >**Packages**
- - TextMeshPro 3.0.4
+> - TextMeshPro 3.0.4
 
 ### Library & api
 1. **Running time 3D obj-model importer** - [Runtime OBJ Importer (unity asset store)](https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?locale=ko-KR)
