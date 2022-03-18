@@ -47,7 +47,7 @@ Azure Spatial Anchors enables developers to build apps on HoloLens, on iOS devic
 # c) Database
 AWS EC2 
 > instance
- - public IPv4 address: 3.34.191.6
+> - public IPv4 address: 3.34.191.6
 
 
 # d) Entire Structure
