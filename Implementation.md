@@ -24,8 +24,7 @@ Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL
 
 ## Development Environment
 ### Tools
-Visual Studio 2019
-
+Visual Studio 2019<br>
 Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL2CPP))<br>
 >**Packages**
  - ASA SDK Core 2.10.2
@@ -46,6 +45,10 @@ Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL
 Azure Spatial Anchors enables developers to build apps on HoloLens, on iOS devices with ARKit support, and on Android devices with ARCore support.
 
 # c) Database
+AWS EC2 
+> instance
+ - public IPv4 address: 3.34.191.6
+
 
 # d) Entire Structure
 ![structure](https://user-images.githubusercontent.com/68338919/158006693-65d81c4c-ec64-4f5c-ba78-56da3b123606.png)
