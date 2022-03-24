@@ -54,6 +54,9 @@ Azure Spatial Anchors enables developers to build apps on HoloLens, on iOS devic
 AWS EC2 
 > instance
 > - public IPv4 address: 3.34.191.6
+> Accessed through My Sql query statement.
+About schema
+![image](https://user-images.githubusercontent.com/69634389/159871287-9cc3bae1-7133-4c38-b5f0-a79c7eeb63cf.png)
 
 MySQL
 
