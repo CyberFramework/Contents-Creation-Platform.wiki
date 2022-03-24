@@ -51,14 +51,14 @@ Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL
 Azure Spatial Anchors enables developers to build apps on HoloLens, on iOS devices with ARKit support, and on Android devices with ARCore support.
 
 # c) Database
-AWS EC2 
-> instance
-> - public IPv4 address: 3.34.191.6
-> Accessed through My Sql query statement.
-About schema
+AWS EC2 <br>
+> instance<br>
+> - public IPv4 address: 3.34.191.6<br>
+> Accessed through My Sql query statement.<br>
+
+About schema<br>
 ![image](https://user-images.githubusercontent.com/69634389/159871287-9cc3bae1-7133-4c38-b5f0-a79c7eeb63cf.png)
 
-MySQL
 
 # d) Entire Structure
 ![structure](https://user-images.githubusercontent.com/68338919/158006693-65d81c4c-ec64-4f5c-ba78-56da3b123606.png)
