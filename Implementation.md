@@ -37,22 +37,22 @@ Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL
  - ASA SDK for Android 2.10.2
  - ASA SDK for Windows 2.10.2
 
-  SDKs for using Azure Spatial Anchor
+SDKs for using Azure Spatial Anchor
 <br><br>
  - OpenXR Plugin 1.2.8
 
-  OpenXR is native engine developed by Khronos that aims to simplify AR/VR development by allowing developers to seamlessly target a wide range of AR/VR devices.
+OpenXR is native engine developed by Khronos that aims to simplify AR/VR development by allowing developers to seamlessly target a wide range of AR/VR devices.
 <br><br>
 
  - Mixed Reality OpenXR Plugin 1.0.0
 
-  For using OpenXR in HoloLens.
+For using OpenXR in HoloLens.
 <br><br>
 
  - MRTK Foundation 2.7.2
  - MRTK Standard Assets 2.7.2
 
-  Mixed Reality Tool Kit - [Official Document](https://docs.microsoft.com/ko-kr/windows/mixed-reality/mrtk-unity/?view=mrtkunity-2021-05)
+Mixed Reality Tool Kit - [Official Document](https://docs.microsoft.com/ko-kr/windows/mixed-reality/mrtk-unity/?view=mrtkunity-2021-05)
 <br><br>
 
  - AR Foundation 4.1.7
@@ -62,6 +62,9 @@ AR Foundation allows you to work with augmented reality platforms in a multi-pla
 <br><br>
 
  - TextMeshPro 3.0.6
+
+TextMeshPro provides Improved Control over text formatting and layout with features like character, word, line and paragraph spacing, kerning, justified text, Links, over 30 Rich Text Tags available, support for Multi Font & Sprites, Custom Styles and more.
+<br><br>
 
 ### Library & api
 1. **Running time 3D obj-model importer** - [Runtime OBJ Importer (unity asset store)](https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?locale=ko-KR)
