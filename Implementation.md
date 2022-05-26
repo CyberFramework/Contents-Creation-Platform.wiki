@@ -15,7 +15,15 @@ Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL
 > - TextMeshPro 3.0.4
 
 ### Library & api
-1. **Running time 3D obj-model importer** - [Runtime OBJ Importer (unity asset store)](https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?locale=ko-KR)
+1. **Running time 3D obj-model importer (ver2.02, 2019.02.05) ** - [Runtime OBJ Importer (unity asset store)](https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?locale=ko-KR)
+> Fast, simple to use, works in the editor and at runtime.<br>
+> This asset is the one for you if you're looking into importing OBJ models!<br>
+> This importer not only supports importing the OBJ mesh, it also supports:<br>
+> - Ability to load OBJ file from stream <br>
+> - mtl file loading, and texture loading (dds, crn, jpg, jpeg, png, tga [24/32 bit + rle], bmp) <br>
+> - Triangle, Quad, and Ngon import <br>
+> - Fast loading times <br>
+> - Works in both the editor, and runtime* *see readme for runtime requirements<br>
 
 # b) Application
 
@@ -79,7 +87,16 @@ AWS EC2 <br>
 > Accessed through My Sql query statement.<br>
 
 About schema<br>
-![image](https://user-images.githubusercontent.com/69634389/159871287-9cc3bae1-7133-4c38-b5f0-a79c7eeb63cf.png)
+![image](https://user-images.githubusercontent.com/69634389/159871287-9cc3bae1-7133-4c38-b5f0-a79c7eeb63cf.png)<br>
+model_obj_database: Stores the link where the 3d file (.obj) is saved and the model name.<br>
+  > This is a table that stores model information under a name that can be easily recognized by users.<br>
+
+anchor_model_database: Creates a modelID value to distinguish between the information of the 3D file and the duplicate 3D file in the anchor ID, which is a unique value of the content.<br>
+  > This is a table to classify the same model in one content.<br>
+  > Create a unique ID for the model in the content upload platform<br>
+
+model_status: Matches xyz coordinates with rotation and scale values to ID, which is the unique value of each object model, and stores it.<br>
+  > To calculate the relative coordinates of the model that change according to the actual world location coordinates of other devices, store the relative coordinates of the model's host<br>
 
 
 # d) Entire Structure
