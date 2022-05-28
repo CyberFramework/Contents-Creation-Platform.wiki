@@ -24,9 +24,9 @@ Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL
 > - Triangle, Quad, and Ngon import <br>
 > - Fast loading times <br>
 > - Works in both the editor, and runtime* *see readme for runtime requirements<br>
-2. Unity MySql Dynamic Link Library
-> To use MySql query in Unity
-> Dll file applied to the project so that Unity can use Mysql query to get selected data from AWS
+2. Unity MySql Dynamic Link Library <br>
+> To use MySql query in Unity <br>
+> Dll file applied to the project so that Unity can use Mysql query to get selected data from AWS <br>
 
 
 # b) Application
