@@ -15,7 +15,7 @@ Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL
 > - TextMeshPro 3.0.4
 
 ### Library & api
-1. **Running time 3D obj-model importer (ver2.02, 2019.02.05) ** - [Runtime OBJ Importer (unity asset store)](https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?locale=ko-KR)
+1. Running time 3D obj-model importer (ver2.02, 2019.02.05) - [Runtime OBJ Importer (unity asset store)](https://assetstore.unity.com/packages/tools/modeling/runtime-obj-importer-49547?locale=ko-KR)
 > Fast, simple to use, works in the editor and at runtime.<br>
 > This asset is the one for you if you're looking into importing OBJ models!<br>
 > This importer not only supports importing the OBJ mesh, it also supports:<br>
@@ -24,6 +24,10 @@ Unity 2020.3 (Android Build Support, UWP Build Support, Windows Build Support(IL
 > - Triangle, Quad, and Ngon import <br>
 > - Fast loading times <br>
 > - Works in both the editor, and runtime* *see readme for runtime requirements<br>
+2. Unity MySql Dynamic Link Library
+> To use MySql query in Unity
+> Dll file applied to the project so that Unity can use Mysql query to get selected data from AWS
+
 
 # b) Application
 
