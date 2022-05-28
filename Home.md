@@ -34,4 +34,9 @@ Jo min hyeok mhcho98@gmail.com / Git : [CyberFramework](https://github.com/Cyber
 Bange geun-ho panggeunho@gmail.com / Git : [banggeunho](https://github.com/banggeunho)
 
 ### Reference
+Demo model reference
+> https://free3d.com/ko/3d-model/small-house-174339.html <br>
+> https://free3d.com/ko/3d-model/array-house-example-3033.html <br>
+> https://people.sc.fsu.edu/~jburkardt/data/obj <br>
+
 [Reference](https://github.com/CyberFramework/Contents-Creation-Platform/wiki/Reference)
